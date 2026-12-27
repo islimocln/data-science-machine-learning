@@ -1,0 +1,9 @@
+step,detail
+Parse dates,Date -> datetime; Year/Month derived and verified against YR/MO
+Drop columns,"22 columns dropped: ['DA', 'DR', 'FB', 'FT', 'FTI', 'ITH', 'MAX', 'MEA', 'MIN', 'MO', 'PGT', 'PRCP', 'RHN', 'RHX', 'RVG', 'SD3', 'SND', 'SNF', 'SPD', 'WTE', 'WindGustSpd', 'YR']"
+Fix text values,Precip 'T' -> 0.0 (16753 rows); Snowfall '#VALUE!' -> NaN (44 rows)
+Remove duplicates,"10 duplicate (STA, Date) rows removed"
+Sentinel values,474 MaxTemp values equal to 0 °F with missing source value set to NaN; 2 remaining rows with MaxTemp < MinTemp removed
+Merge stations,"Station name, country, latitude, longitude and elevation joined on STA/WBAN; Elevation 9999 (unknown) -> NaN"
+Drop incomplete rows,3984 rows missing the target or a model feature dropped
+Outliers,Flagged with the IQR rule and inspected; kept because extreme values come from real high-latitude stations / heavy-rain days
