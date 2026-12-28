@@ -10,6 +10,7 @@ Each topic has its own folder, and each project inside it has its own README, no
 | Topic | Project | What it covers |
 |---|---|---|
 | Linear Regression | [WWII Weather Data Cleaning & Regression](Linear-Regression/WWII-Weather-Data-Cleaning) | Data cleaning (hidden placeholders, duplicates, text in numeric columns), EDA, simple and multiple linear regression, residual diagnostics |
+| Exploratory Data Analysis | [Iris Dataset EDA](Iris-Dataset) | Data checks, species comparison with histograms, box plots, scatter and pair plots, correlation, Simpson's paradox |
 
 More projects will be added as the course progresses.
 

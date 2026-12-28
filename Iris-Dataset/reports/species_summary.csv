@@ -1,0 +1,17 @@
+,,setosa,versicolor,virginica
+sepal_length,mean,5.01,5.94,6.59
+sepal_length,std,0.35,0.52,0.64
+sepal_length,min,4.3,4.9,4.9
+sepal_length,max,5.8,7.0,7.9
+sepal_width,mean,3.43,2.77,2.97
+sepal_width,std,0.38,0.31,0.32
+sepal_width,min,2.3,2.0,2.2
+sepal_width,max,4.4,3.4,3.8
+petal_length,mean,1.46,4.26,5.55
+petal_length,std,0.17,0.47,0.55
+petal_length,min,1.0,3.0,4.5
+petal_length,max,1.9,5.1,6.9
+petal_width,mean,0.25,1.33,2.03
+petal_width,std,0.11,0.2,0.27
+petal_width,min,0.1,1.0,1.4
+petal_width,max,0.6,1.8,2.5
