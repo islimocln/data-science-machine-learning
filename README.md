@@ -12,6 +12,7 @@ Each topic has its own folder, and each project inside it has its own README, no
 | Linear Regression | [WWII Weather Data Cleaning & Regression](Linear-Regression/WWII-Weather-Data-Cleaning) | Data cleaning (hidden placeholders, duplicates, text in numeric columns), EDA, simple and multiple linear regression, residual diagnostics |
 | Exploratory Data Analysis | [Iris Dataset EDA](Iris-Dataset) | Data checks, species comparison with histograms, box plots, scatter and pair plots, correlation, Simpson's paradox |
 | Decision Trees | [Car Evaluation](Decision-Tree/Car-Evaluation) | Ordinal encoding, decision tree classifier and regressor, hyperparameter tuning with GridSearchCV, depth curves, feature importance |
+| AdaBoost & Model Comparison | [Diabetes Prediction](Diabetes) | Hidden missing values, median vs KNN vs regression imputation, data leakage, comparison of 8 tuned classifiers, threshold selection |
 
 More projects will be added as the course progresses.
 
