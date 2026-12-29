@@ -1,0 +1,5 @@
+model,train R2,test R2,test RMSE,test MAE,depth,leaves
+Baseline (always the mean),0.0,-0.0,0.741,0.582,0,1
+"Tree, max_depth=3",0.566,0.574,0.484,0.276,3,4
+"Tree, default settings",1.0,0.968,0.132,0.012,12,74
+"Tree, tuned (GridSearchCV)",0.993,0.976,0.115,0.014,11,66

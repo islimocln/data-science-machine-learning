@@ -1,0 +1,5 @@
+model,train accuracy,test accuracy,test macro F1,depth,leaves
+Baseline (always unacc),0.7,0.699,0.206,0,1
+"Tree, max_depth=3",0.789,0.803,0.372,3,4
+"Tree, default settings",1.0,0.991,0.976,12,81
+"Tree, tuned (GridSearchCV)",0.999,0.991,0.968,11,96
