@@ -1,0 +1,5 @@
+,R2,RMSE
+no log,0.6071,59613.1985
+log of income only,0.5632,62862.2127
+log of the size columns only,0.6295,57892.3556
+log of all five,0.5826,61445.4085

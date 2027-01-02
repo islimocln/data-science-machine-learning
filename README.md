@@ -13,6 +13,7 @@ Each topic has its own folder, and each project inside it has its own README, no
 | Exploratory Data Analysis | [Iris Dataset EDA](Iris-Dataset) | Data checks, species comparison with histograms, box plots, scatter and pair plots, correlation, Simpson's paradox |
 | Decision Trees | [Car Evaluation](Decision-Tree/Car-Evaluation) | Ordinal encoding, decision tree classifier and regressor, hyperparameter tuning with GridSearchCV, depth curves, feature importance |
 | AdaBoost & Model Comparison | [Diabetes Prediction](Diabetes) | Hidden missing values, median vs KNN vs regression imputation, data leakage, comparison of 8 tuned classifiers, threshold selection |
+| Feature Transformation | [California Housing Prices](Transformer/California-Housing) | Skewness, log vs Box-Cox vs Yeo-Johnson vs quantile, target transformation, effect on linear regression, KNN, random forest and XGBoost |
 
 More projects will be added as the course progresses.
 

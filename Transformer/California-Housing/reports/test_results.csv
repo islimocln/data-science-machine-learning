@@ -1,0 +1,9 @@
+model,version,features,target,R2,RMSE,MAE
+Linear regression,no transformation,None,None,0.6263,58769.4828,43594.2134
+Linear regression,best in CV,Box-Cox,Box-Cox,0.6477,57061.5515,40957.1996
+KNN,no transformation,None,None,0.6931,53263.4157,37460.7494
+KNN,best in CV,Quantile,None,0.691,53445.6834,37519.2506
+Random forest,no transformation,None,None,0.7956,43462.8975,29405.6524
+Random forest,best in CV,Quantile,None,0.7958,43449.8536,29397.7335
+XGBoost,no transformation,None,None,0.8182,40991.3208,27699.1467
+XGBoost,best in CV,Quantile,None,0.8182,40991.3208,27699.1467
