@@ -1,0 +1,5 @@
+,accuracy,precision,recall,f1,bad customers accepted,good customers rejected,total cost
+Accept everyone,0.7,0.0,0.0,0.0,60.0,0.0,300.0
+Reject everyone,0.3,0.3,1.0,0.462,0.0,140.0,140.0
+"Model, default threshold",0.75,0.6,0.5,0.545,30.0,20.0,170.0
+"Model, cost-based threshold",0.6,0.414,0.8,0.545,12.0,68.0,128.0

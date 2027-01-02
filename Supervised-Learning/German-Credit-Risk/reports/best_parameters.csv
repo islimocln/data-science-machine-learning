@@ -1,0 +1,11 @@
+model,best parameters
+Logistic regression,"{'C': 0.1, 'class_weight': 'balanced'}"
+KNN,"{'n_neighbors': 51, 'p': 1, 'weights': 'distance'}"
+SVM,"{'C': 3, 'gamma': 0.03}"
+Naive Bayes,{'var_smoothing': 0.1}
+Decision tree,"{'criterion': 'entropy', 'max_depth': 7, 'min_samples_leaf': 10}"
+Random forest,"{'class_weight': None, 'max_depth': 12, 'max_features': 'sqrt', 'min_samples_leaf': 11, 'n_estimators': 200}"
+AdaBoost,"{'learning_rate': 1, 'n_estimators': 300}"
+Gradient boosting,"{'learning_rate': 0.0152, 'max_depth': 5, 'min_samples_leaf': 15, 'n_estimators': 220, 'subsample': 0.6812}"
+XGBoost,"{'colsample_bytree': 0.6234, 'learning_rate': 0.0805, 'max_depth': 3, 'min_child_weight': 1, 'n_estimators': 150, 'reg_lambda': 1.4299, 'subsample': 0.6148}"
+LightGBM,"{'colsample_bytree': 0.6527, 'learning_rate': 0.0428, 'max_depth': 3, 'min_child_samples': 20, 'n_estimators': 218, 'num_leaves': 7, 'subsample': 0.6072, 'subsample_freq': 1}"

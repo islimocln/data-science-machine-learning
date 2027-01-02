@@ -1,0 +1,4 @@
+,original features,with new features,mean difference,folds improved (of 25)
+Logistic regression,0.747,0.746,-0.001,13.0
+Random forest,0.7554,0.7616,0.0062,17.0
+Gradient boosting,0.7554,0.7576,0.0022,16.0
